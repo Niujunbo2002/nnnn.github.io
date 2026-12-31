@@ -99,6 +99,13 @@
     \end{tabular*}\vspace{-7pt}
 }
 
+\newcommand{\resumeProjectHeadingWrap}[1]{
+    \item
+    \begin{tabularx}{\textwidth}{@{}X@{}}
+      \small#1\\
+    \end{tabularx}\vspace{-7pt}
+}
+
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 % Fixed-width venue label: the box is INSIDE the brackets, so both [ and ] align
@@ -186,7 +193,7 @@
 \vspace{-5pt}
 \resumeSubHeadingListStart
 
-\resumeProjectHeading{\venuewide{EMNLP 2026} \textbf{\textcolor{blue}{TRACE}: Temporal Retrieval with Anchored and Convergent Evidence for Long-Horizon Video}}{~}
+\resumeProjectHeadingWrap{\venuewide{EMNLP 2026 Oral} \textbf{\textcolor{blue}{TRACE}: Temporal Retrieval with Anchored and Convergent Evidence for Long-Horizon Video Understanding}}
 \resumeItemListStart
 \resumeItem{P. Liu\textsuperscript{*}, \textbf{Junbo Niu}\textsuperscript{*}, X. Hu, Z. Shi, Z. Wang, L. Huang, S. Liu}
 \resumeItemListEnd
